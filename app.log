@@ -1,0 +1,17 @@
+2025-11-16 12:15:34,750 - __main__ - INFO - Starting Compress PDF Tool service
+2025-11-16 12:15:34,788 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.182.12.154:5000
+2025-11-16 12:15:34,791 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-16 12:16:03,128 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 12:16:03] "GET / HTTP/1.1" 200 -
+2025-11-16 12:16:03,772 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 12:16:03] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-16 12:16:03,934 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 12:16:03] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-11-16 12:16:43,298 - __main__ - INFO - File uploaded to uploads\080aa276_merged_3.pdf
+2025-11-16 12:16:43,298 - __main__ - INFO - Compressing PDF: uploads\080aa276_merged_3.pdf with level: medium
+2025-11-16 12:16:43,417 - __main__ - INFO - PDF compressed successfully: 310671 bytes -> 310211 bytes
+2025-11-16 12:16:43,426 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 12:16:43] "POST /compress HTTP/1.1" 200 -
+2025-11-16 12:17:30,974 - __main__ - INFO - File uploaded to uploads\5cac3ffa_merged_3.pdf
+2025-11-16 12:17:30,974 - __main__ - INFO - Compressing PDF: uploads\5cac3ffa_merged_3.pdf with level: high
+2025-11-16 12:17:31,058 - __main__ - INFO - PDF compressed successfully: 310671 bytes -> 106903 bytes
+2025-11-16 12:17:31,066 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 12:17:31] "POST /compress HTTP/1.1" 200 -
